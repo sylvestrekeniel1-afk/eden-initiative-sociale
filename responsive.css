@@ -1,0 +1,287 @@
+/* =========================================
+   EDEN INITIATIVE SOCIALE
+   RESPONSIVE DESIGN - TOUTES LES PAGES
+========================================= */
+
+
+/* =========================================
+   TABLETTES - 1024px
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    /* GENERAL */
+    section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    /* HERO */
+    .hero,
+    .about-hero,
+    .actions-hero,
+    .contact-hero {
+        min-height: 450px;
+        padding: 60px 5%;
+    }
+
+    .hero h1,
+    .about-hero h1,
+    .actions-hero h1,
+    .contact-hero h1 {
+        font-size: 40px;
+    }
+
+    /* DOMAINES ET CARTES */
+    .domains-grid,
+    .action-domains-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* PRESENTATION */
+    .presentation,
+    .approach {
+        gap: 30px;
+    }
+
+    .presentation img,
+    .approach img {
+        max-width: 100%;
+    }
+
+    /* VALEURS */
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILES - 768px
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* GENERAL */
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* HEADER ET NAVIGATION */
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    /* HERO */
+    .hero,
+    .about-hero,
+    .actions-hero,
+    .contact-hero {
+        min-height: auto;
+        padding: 70px 6%;
+        text-align: center;
+    }
+
+    .hero h1,
+    .about-hero h1,
+    .actions-hero h1,
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p,
+    .about-hero p,
+    .actions-hero p,
+    .contact-hero p {
+        font-size: 15px;
+    }
+
+    /* BOUTONS */
+    .hero a,
+    .about-hero a,
+    .actions-hero a,
+    .contact-hero a {
+        display: inline-block;
+        margin-top: 15px;
+    }
+
+    /* DOMAINES */
+    .domains-grid,
+    .action-domains-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* PRESENTATION */
+    .presentation,
+    .approach,
+    .mission-vision {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .presentation img,
+    .approach img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* MISSION ET VISION */
+    .mission-vision {
+        gap: 20px;
+    }
+
+    /* VALEURS */
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* REALISATIONS ET PROJETS */
+    .realisations-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CONTACT */
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .write-heading h2 {
+        font-size: 30px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 35px 6%;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   PETITS MOBILES - 480px
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    /* GENERAL */
+    section {
+        padding: 45px 5%;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    /* HEADER */
+    header {
+        padding: 12px 4%;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    /* HERO */
+    .hero,
+    .about-hero,
+    .actions-hero,
+    .contact-hero {
+        padding: 55px 5%;
+    }
+
+    .hero h1,
+    .about-hero h1,
+    .actions-hero h1,
+    .contact-hero h1 {
+        font-size: 27px;
+    }
+
+    /* VALEURS */
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CARTES */
+    .domain-card,
+    .action-card,
+    .contact-card {
+        padding: 25px 20px;
+    }
+
+    /* IMAGES */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* CONTACT */
+    .contact-write {
+        padding: 45px 5%;
+    }
+
+    .contact-card span {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    /* FOOTER */
+    .footer h3 {
+        font-size: 19px;
+    }
+
+    .footer p {
+        font-size: 13px;
+    }
+
+}
