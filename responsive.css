@@ -91,21 +91,50 @@
 
     /* HEADER ET NAVIGATION */
     header {
-        padding: 15px 5%;
+        padding: 8px 5%;
+        min-height: auto;
     }
 
     nav {
-        flex-wrap: wrap;
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        gap: 5px;
     }
 
     nav ul {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
+        gap: 8px;
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        padding: 8px 0;
+        margin: 0;
+        background: transparent;
+    }
+
+    nav ul li {
+        list-style: none;
+        width: 100%;
+        text-align: center;
     }
 
     nav ul li a {
         font-size: 14px;
+        padding: 5px 12px;
+        display: inline-block;
+        background: transparent;
+        color: #1b4332;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    nav ul li a:hover {
+        background: transparent;
+        color: #e58b45;
+        transform: translateX(4px);
     }
 
     /* HERO */
@@ -161,9 +190,46 @@
         height: auto;
     }
 
+    .presentation-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    gap: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.presentation-content h2,
+.presentation-content p,
+.presentation-content .section-tag {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.presentation-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
     /* MISSION ET VISION */
     .mission-vision {
-        gap: 20px;
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .mission-card,
+    .vision-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-wrap: break-word;
     }
 
     /* VALEURS */
@@ -189,6 +255,21 @@
 
     .write-heading h2 {
         font-size: 30px;
+    }
+
+     .mission-vision {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .mission-card,
+    .vision-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-wrap: break-word;
     }
 
     /* FOOTER */
@@ -221,15 +302,50 @@
 
     /* HEADER */
     header {
-        padding: 12px 4%;
+        padding: 8px 5%;
+        min-height: auto;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
     }
 
     nav ul {
-        gap: 10px;
+        gap: 8px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 8px 0;
+        margin: 0;
+        background: transparent;
+    }
+
+    nav ul li {
+        list-style: none;
+        width: 100%;
+        text-align: center;
     }
 
     nav ul li a {
-        font-size: 12px;
+        display: inline-block;
+        font-size: 15px;
+        padding: 5px 12px;
+        background: transparent;
+        color: #1b4332;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    nav ul li a:hover {
+        background: transparent;
+        color: #e58b45;
+        transform: translateX(4px);
     }
 
     /* HERO */
@@ -247,6 +363,31 @@
         font-size: 27px;
     }
 
+    .presentation-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    gap: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.presentation-content h2,
+.presentation-content p,
+.presentation-content .section-tag {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.presentation-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    overflow-wrap: break-word;
+}
     /* VALEURS */
     .values-grid {
         grid-template-columns: 1fr;
